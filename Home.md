@@ -1,1 +1,3 @@
-Welcome to the D6-VIJAYLAXMI wiki!
+|sr.no|Name|Branch|Hobbies|Photo|
+|-----|----|------|-------|-----|
+|1|Vijaylaxmi.Alagawadi|EC|Reading||
