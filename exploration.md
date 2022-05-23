@@ -11,7 +11,7 @@ In XYZ Bank there is need of Automatic Coin Sorting and coins counting machines 
 |4.|How many types of coins are to be sorted|coins of 1rs/,2rs/,5rs/ and 10rs/|Constraints|
 |5.|How many coins are to be sorted and counted at same time| As much as possible such that it will make work easier |Function |
 |6.|It should portable or fixed|portable| objective |
-|7.|Any display to show how m### any coins are sorted and counted?|Yes, if it can be done in our budget |Function|
+|7.|Any display to show how much any coins are sorted and counted?|Yes, if it can be done in our budget |Function|
 |8.|What type of material should be the machine made up of |Any type of metals,priferably steel.|Objective |
 |9.|What is the life time of device|It should work in good condition for minimum of 10 years|Constraints |
 |10.|What should be the color of machine|decent color|Objective|
@@ -59,6 +59,6 @@ design a automatic coins sorting and counting for XYZ bank account which can als
 |SI.No|Functions|
 |-----|---------|
 |01|More number of coins sorted |
-|02|The dislay should be built in |
+|02|The display should be built in |
 |03|top quality sensors area|
 |04|it should work on battery|
